@@ -70,8 +70,8 @@ def add_words(collection, words):
     for start in range(0, len(words), batch_size):
         batch = words[start:start + batch_size]
         collection.add(
-            ids=[f"word_{index}" for index in range(start, start + len(batch))],
-            documents=batch,
+            ids=batch,
+            documents=batch
         )
 
 
